@@ -97,6 +97,21 @@ I'm a DevOps engineer at [PufferSoft](https://www.puffersoft.com/), where I buil
 | [gitops](https://github.com/kanzalqalandri/gitops) | Low-templating Argo CD app-of-apps layout for managing several Kubernetes clusters from one repo. |
 | [system-setup](https://github.com/kanzalqalandri/system-setup) | Idempotent provisioning of a Linux workstation with DevOps tooling. |
 
+## Open source contributions
+
+| Project | Contribution | Status |
+|---|---|---|
+| [OpenSearch Kubernetes Operator](https://github.com/opensearch-project/opensearch-k8s-operator) | [Add missing `caSecret` in the Helm template](https://github.com/opensearch-project/opensearch-k8s-operator/pull/903) | Merged |
+| [OpenSearch Kubernetes Operator](https://github.com/opensearch-project/opensearch-k8s-operator) | [Add missing `snapshotRepositories` option to the Helm chart](https://github.com/opensearch-project/opensearch-k8s-operator/pull/826) | Merged |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | [Linux: show the Open/Quit tray icon](https://github.com/milind-soni/OpenMausBot/pull/7008) | Merged |
+| [CloudNativePG charts](https://github.com/cloudnative-pg/charts) | [Render custom `externalClusters` in standalone mode](https://github.com/cloudnative-pg/charts/pull/832) (fixes [#831](https://github.com/cloudnative-pg/charts/issues/831)) | Open |
+| [flutter_distributor](https://github.com/GopeedLab/flutter_distributor) | [Map pre-release versions to an RPM-compatible `Version`](https://github.com/GopeedLab/flutter_distributor/pull/1) | Open |
+
+Feature requests and bug reports I filed upstream:
+[Rancher: configurable OS disk host caching on the Azure node driver](https://github.com/rancher/rancher/issues/58322),
+[Rancher: Elastic IP from a BYOIP / IPAM pool on the amazonec2 node driver](https://github.com/rancher/rancher/issues/55827),
+[rancher2 Terraform provider: public IPv4 from a BYOIP / IPAM pool](https://github.com/rancher/terraform-provider-rancher2/issues/2308).
+
 ## Writing
 
 - [Deploy Argo CD using Helm with SSL and Ingress](https://kanzal.com/blog/argocd-gitops-deployment/)
