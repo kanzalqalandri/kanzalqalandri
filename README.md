@@ -8,14 +8,34 @@ I'm a DevOps engineer at [PufferSoft](https://www.puffersoft.com/), where I buil
 
 ## Certifications
 
-<p align="left">
-  <a href="https://www.credly.com/badges/f05b5438-7c4b-4580-a2b7-21849f0ef97c"><img src="./certs/kubestronaut.png" alt="CNCF Kubestronaut" width="150"></a>
-  <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/86d40434-8c77-487f-8fa6-3b3527b67329-kanzal-muhammad-ali-qalandri-09940990-c157-4efd-8108-1d292ac21218-certificate.pdf"><img src="./certs/cka.png" alt="Certified Kubernetes Administrator (CKA)" width="150"></a>
-  <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/86d40434-8c77-487f-8fa6-3b3527b67329-kanzal-muhammad-ali-qalandri-25748271-c3fa-4df8-aff3-3e7d30c007d6-certificate.pdf"><img src="./certs/ckad.png" alt="Certified Kubernetes Application Developer (CKAD)" width="150"></a>
-  <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/86d40434-8c77-487f-8fa6-3b3527b67329-kanzal-muhammad-ali-qalandri-dba76565-bc4a-45a2-bdf8-3bf7db5a263e-certificate.pdf"><img src="./certs/cks.png" alt="Certified Kubernetes Security Specialist (CKS)" width="150"></a>
-  <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/86d40434-8c77-487f-8fa6-3b3527b67329-kanzal-muhammad-ali-qalandri-e4eb7564-bb3b-49e3-b025-23a8886c9101-certificate.pdf"><img src="./certs/kcna.png" alt="Kubernetes and Cloud Native Associate (KCNA)" width="150"></a>
-  <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/86d40434-8c77-487f-8fa6-3b3527b67329-kanzal-muhammad-ali-qalandri-8ef00dee-9b91-4ba8-98d3-b91642353b66-certificate.pdf"><img src="./certs/kcsa.png" alt="Kubernetes and Cloud Native Security Associate (KCSA)" width="150"></a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="16%">
+      <a href="https://www.credly.com/badges/f05b5438-7c4b-4580-a2b7-21849f0ef97c"><img src="./certs/kubestronaut.png" alt="CNCF Kubestronaut" width="110"></a><br>
+      <sub><b>Kubestronaut</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/86d40434-8c77-487f-8fa6-3b3527b67329-kanzal-muhammad-ali-qalandri-09940990-c157-4efd-8108-1d292ac21218-certificate.pdf"><img src="./certs/cka.png" alt="Certified Kubernetes Administrator (CKA)" width="110"></a><br>
+      <sub><b>CKA</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/86d40434-8c77-487f-8fa6-3b3527b67329-kanzal-muhammad-ali-qalandri-25748271-c3fa-4df8-aff3-3e7d30c007d6-certificate.pdf"><img src="./certs/ckad.png" alt="Certified Kubernetes Application Developer (CKAD)" width="110"></a><br>
+      <sub><b>CKAD</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/86d40434-8c77-487f-8fa6-3b3527b67329-kanzal-muhammad-ali-qalandri-dba76565-bc4a-45a2-bdf8-3bf7db5a263e-certificate.pdf"><img src="./certs/cks.png" alt="Certified Kubernetes Security Specialist (CKS)" width="110"></a><br>
+      <sub><b>CKS</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/86d40434-8c77-487f-8fa6-3b3527b67329-kanzal-muhammad-ali-qalandri-e4eb7564-bb3b-49e3-b025-23a8886c9101-certificate.pdf"><img src="./certs/kcna.png" alt="Kubernetes and Cloud Native Associate (KCNA)" width="110"></a><br>
+      <sub><b>KCNA</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/86d40434-8c77-487f-8fa6-3b3527b67329-kanzal-muhammad-ali-qalandri-8ef00dee-9b91-4ba8-98d3-b91642353b66-certificate.pdf"><img src="./certs/kcsa.png" alt="Kubernetes and Cloud Native Security Associate (KCSA)" width="110"></a><br>
+      <sub><b>KCSA</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## What I work on
 
