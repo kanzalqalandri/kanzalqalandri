@@ -49,36 +49,36 @@ I'm a DevOps engineer at [PufferSoft](https://www.puffersoft.com/), where I buil
 ## Tech stack
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rancher/rancher-original.svg" alt="Rancher" title="Rancher" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" alt="Helm" title="Helm" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" alt="Argo CD" title="Argo CD" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/flux" alt="Flux" title="Flux" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/drone" alt="Drone CI" title="Drone CI" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/openbao" alt="OpenBao" title="OpenBao" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vault/vault-original.svg" alt="Vault" title="Vault" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/keycloak" alt="Keycloak" title="Keycloak" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/cilium" alt="Cilium" title="Cilium" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/envoyproxy" alt="Envoy" title="Envoy" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" alt="Kafka" title="Kafka" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/minio" alt="MinIO" title="MinIO" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/opensearch" alt="OpenSearch" title="OpenSearch" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opentelemetry/opentelemetry-original.svg" alt="OpenTelemetry" title="OpenTelemetry" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" alt="Prometheus" title="Prometheus" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/victoriametrics" alt="VictoriaMetrics" title="VictoriaMetrics" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/graylog" alt="Graylog" title="Graylog" width="40" height="40">
-  <img src="https://cdn.simpleicons.org/pagerduty" alt="PagerDuty" title="PagerDuty" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go" title="Go" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rancher/rancher-original.svg" alt="Rancher" title="Rancher" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" alt="Helm" title="Helm" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" alt="Argo CD" title="Argo CD" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/flux" alt="Flux" title="Flux" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/drone" alt="Drone CI" title="Drone CI" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/openbao" alt="OpenBao" title="OpenBao" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vault/vault-original.svg" alt="Vault" title="Vault" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/keycloak" alt="Keycloak" title="Keycloak" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/cilium" alt="Cilium" title="Cilium" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/envoyproxy" alt="Envoy" title="Envoy" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" alt="Kafka" title="Kafka" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/minio" alt="MinIO" title="MinIO" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/opensearch" alt="OpenSearch" title="OpenSearch" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opentelemetry/opentelemetry-original.svg" alt="OpenTelemetry" title="OpenTelemetry" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" alt="Prometheus" title="Prometheus" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/victoriametrics" alt="VictoriaMetrics" title="VictoriaMetrics" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/graylog" alt="Graylog" title="Graylog" width="64" height="64">
+  <img src="https://cdn.simpleicons.org/pagerduty" alt="PagerDuty" title="PagerDuty" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go" title="Go" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="64" height="64">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="64" height="64">
 </p>
 
 | Area | Tools |
